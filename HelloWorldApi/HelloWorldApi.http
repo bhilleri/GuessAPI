@@ -1,0 +1,17 @@
+@HelloWorldApi_HostAddress = http://localhost:5090
+
+GET {{HelloWorldApi_HostAddress}}/guess/50
+Accept: application/json
+###
+
+POST {{HelloWorldApi_HostAddress}}/guess
+Content-Type: application/json
+
+{
+  "Guess": 86
+}
+
+###
+GET {{HelloWorldApi_HostAddress}}/guess/allStat
+Accept: application/json
+###

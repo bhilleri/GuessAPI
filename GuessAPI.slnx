@@ -1,0 +1,5 @@
+<Solution>
+  <Folder Name="/Éléments de solution/" />
+  <Project Path="GuessAPITest/GuessAPITests.csproj" Id="6ab57f47-d258-4d2d-80b5-a9777aa30a5b" />
+  <Project Path="HelloWorldApi/GuessAPI.csproj" />
+</Solution>
